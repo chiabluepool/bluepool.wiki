@@ -36,7 +36,7 @@ CLI instructions:
 Chia plots command is pre-set to plot to correct pool key, so you can use `chia plots create` the same way you did before.   
 Make sure you are in Bluepool venv! (`. ./activate` inside Bluepool directory)
 ```
-chia plots create -k 32 -n 10 -t /work_folder -d /destination_folder
+chia plots create -k 32 -b 4000 -u 128 -n 10 -t /work_folder -d /destination_folder
 ```
 
 ## 4) Start harvester (If using CLI)
