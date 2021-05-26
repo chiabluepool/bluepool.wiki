@@ -13,9 +13,9 @@ Go to https://www.bluepool.io and create an account using your email address.
 ## 2) Install GUI or CLI
 
 Download or build a Bluepool client.
-Build instructions:   
-Mac Download:   
-Windows Download:    
+Build instructions:[Build Instructions](https://github.com/chiabluepool/bluepool/wiki/Install)   
+Mac Download:[Download](https://bluepooldownloads.s3.amazonaws.com/Bluepool-0.1.dev25.dmg)   
+Windows Download:[Download](https://bluepooldownloads.s3.amazonaws.com/Bluepool.exe)    
 
 ## 3) Log in
 ### GUI instructions:   
