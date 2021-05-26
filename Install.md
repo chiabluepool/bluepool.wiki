@@ -16,6 +16,7 @@ cd bluepool
 
 sh install.sh
 . ./activate
+chia init
 
 sh install-gui.sh
 
@@ -44,7 +45,7 @@ cd bluepool
 sh install.sh
 
 . ./activate
-
+chia init
 # The GUI requires you have Ubuntu Desktop or a similar windowing system installed.
 # You can not install and run the GUI as root
 
