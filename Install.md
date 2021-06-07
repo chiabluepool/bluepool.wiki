@@ -1,5 +1,5 @@
 # Install: 
-Before installing got to https://www.bluepool.ui and create an account.
+Before installing got to https://www.bluepool.io and create an account.
 
 ## macOS
 
